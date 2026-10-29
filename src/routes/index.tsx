@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout, btn, btnOutline } from "@/components/SiteLayout";
 import hero from "@/assets/hero.jpg";
-import puppy from "@/assets/puppy.jpg";
+import puppy from "@/assets/puppy-classes.jpeg.asset.json";
 import agility from "@/assets/agility.jpg";
 import trainer from "@/assets/trainer.jpg";
 
@@ -18,7 +18,7 @@ export const Route = createFileRoute("/")({
 });
 
 const cards = [
-  { img: puppy, title: "Puppy classes", text: "A happy start: sit, come, gentle play and good manners." },
+  { img: puppy.url, title: "Puppy classes", text: "A happy start: sit, come, gentle play and good manners." },
   { img: trainer, title: "Everyday obedience", text: "Calm walks on the leash and a reliable recall." },
   { img: agility, title: "Agility & fun", text: "Jumps, tunnels and teamwork that builds confidence." },
 ];
