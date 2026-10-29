@@ -3,10 +3,10 @@ import type { ReactNode } from "react";
 
 const nav = [
   { to: "/", label: "Home" },
-  { to: "/about", label: "About me" },
-  { to: "/services", label: "Training & prices" },
-  { to: "/gallery", label: "Gallery" },
-  { to: "/contact", label: "Contact" },
+  { to: "/about", label: "O NÁS" },
+  { to: "/services", label: "CENÍK" },
+  { to: "/gallery", label: "GALERIE" },
+  { to: "/contact", label: "KONTAKT" },
 ] as const;
 
 export function SiteLayout({ children }: { children: ReactNode }) {
