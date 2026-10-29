@@ -32,9 +32,9 @@ function Contact() {
       <PageHeader eyebrow="Contact" title="Let's train together" intro="Tell me a little about your dog and what you'd like to work on." />
       <section className="mx-auto max-w-2xl px-5 py-20">
         <form onSubmit={submit} className="space-y-5 rounded-3xl bg-card p-8 shadow-soft">
-          <label className="block space-y-2"><span className="font-semibold">Your name</span>
+          <label className="block space-y-2"><span className="font-semibold">Jméno</span>
             <input required className={field} value={f.name} onChange={set("name")} /></label>
-          <label className="block space-y-2"><span className="font-semibold">Dog's name & breed</span>
+          <label className="block space-y-2"><span className="font-semibold">Jméno pejska</span>
             <input className={field} value={f.dog} onChange={set("dog")} /></label>
           <label className="block space-y-2"><span className="font-semibold">Trénink</span>
             <select className={field} value={f.training} onChange={set("training")}>
