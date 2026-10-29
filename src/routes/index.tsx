@@ -30,16 +30,16 @@ function Index() {
         <img src={hero} alt="Border collie looking up at its trainer" width={1600} height={1008} className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-6xl px-5 py-28 md:py-40">
-          <p className="font-semibold uppercase tracking-widest text-accent">Dog training with heart</p>
+          <p className="font-semibold uppercase tracking-widest text-accent">TRÉNINKY V HLEDÁNÍ LANÝŽŮ</p>
           <h1 className="mt-3 max-w-xl text-5xl font-bold leading-tight text-primary-foreground md:text-6xl">
-            Happy dogs, happy humans.
+            SPORTOVNÍ HLEDÁNÍ LANÝŽŮ
           </h1>
           <p className="mt-5 max-w-md text-lg text-primary-foreground/90">
-            Patient, reward-based training that helps you and your dog understand each other.
+            POJĎTE S NÁMI TRÉNOVAT VAŠEHO PEJSKA V HLEDÁNÍ LANÝŽŮ
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link to="/contact" className={btn}>Book a session</Link>
-            <Link to="/services" className={btnOutline}>See training</Link>
+            <Link to="/contact" className={btn}>REZERVACE</Link>
+            <Link to="/services" className={btnOutline}>INFORMACE</Link>
           </div>
         </div>
       </section>
