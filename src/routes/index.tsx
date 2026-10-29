@@ -1,24 +1,71 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { SiteLayout, btn, btnOutline } from "@/components/SiteLayout";
+import hero from "@/assets/hero.jpg";
+import puppy from "@/assets/puppy.jpg";
+import agility from "@/assets/agility.jpg";
+import trainer from "@/assets/trainer.jpg";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Happy Paws Training — Kind dog training" },
+      { name: "description", content: "Friendly, reward-based dog training: puppy classes, obedience and agility." },
+      { property: "og:title", content: "Happy Paws Training" },
+      { property: "og:description", content: "Friendly, reward-based dog training: puppy classes, obedience and agility." },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
+const cards = [
+  { img: puppy, title: "Puppy classes", text: "A happy start: sit, come, gentle play and good manners." },
+  { img: trainer, title: "Everyday obedience", text: "Calm walks on the leash and a reliable recall." },
+  { img: agility, title: "Agility & fun", text: "Jumps, tunnels and teamwork that builds confidence." },
+];
+
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <SiteLayout>
+      <section className="relative overflow-hidden">
+        <img src={hero} alt="Border collie looking up at its trainer" width={1600} height={1008} className="absolute inset-0 h-full w-full object-cover" />
+        <div className="absolute inset-0 bg-hero-fade" />
+        <div className="relative mx-auto max-w-6xl px-5 py-28 md:py-40">
+          <p className="font-semibold uppercase tracking-widest text-accent">Dog training with heart</p>
+          <h1 className="mt-3 max-w-xl text-5xl font-bold leading-tight text-primary-foreground md:text-6xl">
+            Happy dogs, happy humans.
+          </h1>
+          <p className="mt-5 max-w-md text-lg text-primary-foreground/90">
+            Patient, reward-based training that helps you and your dog understand each other.
+          </p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link to="/contact" className={btn}>Book a session</Link>
+            <Link to="/services" className={btnOutline}>See training</Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-5 py-20">
+        <h2 className="text-3xl font-bold md:text-4xl">How I can help</h2>
+        <div className="mt-10 grid gap-6 md:grid-cols-3">
+          {cards.map((c) => (
+            <Link to="/services" key={c.title} className="group overflow-hidden rounded-2xl bg-card shadow-soft transition-transform hover:-translate-y-1">
+              <img src={c.img} alt={c.title} loading="lazy" width={1024} height={1024} className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+              <div className="p-6">
+                <h3 className="text-xl font-semibold">{c.title}</h3>
+                <p className="mt-2 text-muted-foreground">{c.text}</p>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-sage/30">
+        <div className="mx-auto flex max-w-6xl flex-col items-center gap-5 px-5 py-16 text-center">
+          <h2 className="text-3xl font-bold">Ready to start training?</h2>
+          <p className="max-w-lg text-muted-foreground">Tell me about your dog and we'll find the right plan together.</p>
+          <Link to="/contact" className={btn}>Get in touch</Link>
+        </div>
+      </section>
+    </SiteLayout>
   );
 }
