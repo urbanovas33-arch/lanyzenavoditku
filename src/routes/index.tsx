@@ -30,7 +30,7 @@ function Index() {
         <img src={hero} alt="Border collie looking up at its trainer" width={1600} height={1008} className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-6xl px-5 py-28 md:py-40">
-          <p className="font-semibold uppercase tracking-widest text-accent">TRÉNINKY V HLEDÁNÍ LANÝŽŮ</p>
+          <p className="font-semibold uppercase tracking-widest text-accent">VÍTEJTE!</p>
           <h1 className="mt-3 max-w-xl text-5xl font-bold leading-tight text-primary-foreground md:text-6xl">
             SPORTOVNÍ HLEDÁNÍ LANÝŽŮ
           </h1>
@@ -45,7 +45,7 @@ function Index() {
       </section>
 
       <section className="mx-auto max-w-6xl px-5 py-20">
-        <h2 className="text-3xl font-bold md:text-4xl">How I can help</h2>
+        <h2 className="text-3xl font-bold md:text-4xl">AKTUALITY</h2>
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           {cards.map((c) => (
             <Link to="/services" key={c.title} className="group overflow-hidden rounded-2xl bg-card shadow-soft transition-transform hover:-translate-y-1">
