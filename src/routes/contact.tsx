@@ -14,7 +14,7 @@ export const Route = createFileRoute("/contact")({
   component: Contact,
 });
 
-const EMAIL = "hello@happypaws.example";
+const EMAIL = "petrau@volny.cz";
 const field = "w-full rounded-xl border border-input bg-card px-4 py-3 outline-none focus:ring-2 focus:ring-ring";
 
 function Contact() {
@@ -36,14 +36,14 @@ function Contact() {
             <input required className={field} value={f.name} onChange={set("name")} /></label>
           <label className="block space-y-2"><span className="font-semibold">Dog's name & breed</span>
             <input className={field} value={f.dog} onChange={set("dog")} /></label>
-          <label className="block space-y-2"><span className="font-semibold">Training</span>
+          <label className="block space-y-2"><span className="font-semibold">Trénink</span>
             <select className={field} value={f.training} onChange={set("training")}>
               <option>Puppy class</option><option>Private lesson</option><option>Agility session</option><option>Not sure yet</option>
             </select></label>
-          <label className="block space-y-2"><span className="font-semibold">Message</span>
+          <label className="block space-y-2"><span className="font-semibold">Zpráva</span>
             <textarea rows={5} className={field} value={f.message} onChange={set("message")} /></label>
-          <button type="submit" className={`${btn} w-full`}>Send message</button>
-          <p className="text-center text-sm text-muted-foreground">Or email me directly: {EMAIL}</p>
+          <button type="submit" className={`${btn} w-full`}>POSLAT</button>
+          <p className="text-center text-sm text-muted-foreground">Nebo mi napište: {EMAIL}</p>
         </form>
       </section>
     </SiteLayout>
