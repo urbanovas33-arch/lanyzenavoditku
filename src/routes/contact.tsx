@@ -29,7 +29,7 @@ function Contact() {
 
   return (
     <SiteLayout>
-      <PageHeader eyebrow="Contact" title="Let's train together" intro="Tell me a little about your dog and what you'd like to work on." />
+      <PageHeader eyebrow="KONTAKT" title="Napište nám" intro="Přihlášení se" />
       <section className="mx-auto max-w-2xl px-5 py-20">
         <form onSubmit={submit} className="space-y-5 rounded-3xl bg-card p-8 shadow-soft">
           <label className="block space-y-2"><span className="font-semibold">Jméno</span>
