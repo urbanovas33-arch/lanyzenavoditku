@@ -35,8 +35,8 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <main className="flex-1">{children}</main>
       <footer className="bg-secondary text-secondary-foreground">
         <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-4 px-5 py-8 text-sm">
-          <p className="font-display text-lg">🐾 Happy Paws Training</p>
-          <p className="opacity-80">Kind, reward-based training for every dog.</p>
+          <p className="font-display text-lg">🐾 SPORTOVNÍ HLEDÁNÍ LANÝŽŮ S HUBERTEM</p>
+          <p className="opacity-80">@SARASISIURBAN</p>
         </div>
       </footer>
     </div>
