@@ -15,14 +15,14 @@ export const Route = createFileRoute("/services")({
 
 const services = [
   { name: "1 trénink", price: "550 Kč", per: "", points: ["Malá skupina, do 4 pejsků", "plošné hledání lanýžů & značení", "60 minut"] },
-  { name: "Soukromá lekce", price: "800 Kč", per: "", points: ["One-on-one with you and your dog", "značení nálezu, hledání tréninkového lanýže", "45 minut"], featured: true },
+  { name: "Soukromá lekce", price: "800 Kč", per: "", points: ["soukromý trénink", "značení nálezu, hledání tréninkového lanýže", "45 minut"], featured: true },
   { name: "Pernamentka 10x trénink", price: "4 500 Kč", per: "", points: ["Jumps, tunnels and weaving", "Builds confidence and focus", "60 minutes"] },
 ];
 
 function Services() {
   return (
     <SiteLayout>
-      <PageHeader eyebrow="CENÍK TRÉNINKŮ" title="SPORTOVNÍ HLEDÁNÍ LANÝŽŮ" intro="Simple, honest prices. Not sure what fits? Write to me and we'll figure it out." />
+      <PageHeader eyebrow="CENÍK TRÉNINKŮ" title="SPORTOVNÍ HLEDÁNÍ LANÝŽŮ" intro="Vyberte si z nabídky" />
       <section className="mx-auto grid max-w-6xl gap-6 px-5 py-20 md:grid-cols-3">
         {services.map((s) => (
           <div key={s.name} className={`flex flex-col rounded-3xl p-8 shadow-soft ${s.featured ? "bg-secondary text-secondary-foreground" : "bg-card"}`}>
