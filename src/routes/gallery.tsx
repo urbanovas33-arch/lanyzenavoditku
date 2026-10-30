@@ -22,7 +22,7 @@ export const Route = createFileRoute("/gallery")({
 
 const photos = [
   { src: poster.url, alt: "Plakát Sportovní hledání lanýžů s Hubertem" },
-  { src: hubertSuit.url, alt: "Hubert v obleku s kloboukem a kávou" },
+  { src: hubertSuit.url, alt: "Hubert v obleku s kloboukem a kávou (AI)" },
   { src: stand.url, alt: "Závody v lovu lanýžů 2026/25.10." },
   { src: clubItaliano.url, alt: "Club Italiano Lagotto — Máte doma lanýžového specialistu?" },
   { src: studDog.url, alt: "Hubert — Nejlepší pracovní pes 2025" },
