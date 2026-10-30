@@ -18,9 +18,9 @@ export const Route = createFileRoute("/")({
 });
 
 const cards = [
-  { img: puppy.url, title: "Puppy classes", text: "A happy start: sit, come, gentle play and good manners." },
-  { img: trainer, title: "Everyday obedience", text: "Calm walks on the leash and a reliable recall." },
-  { img: agility, title: "Agility & fun", text: "Jumps, tunnels and teamwork that builds confidence." },
+  { img: puppy.url, title: "Hubertův pohárek 2026", text: "Závody v lovu lanýžů 25.10.2026 v Táboře." },
+  { img: trainer, title: "Sportovní hledání lanýžů", text: "Čmuchání s Vaším Lagotto Romagnolo" },
+  { img: agility, title: "PERNAMENTKA", text: "Pernamentka na 10 tréninků" },
 ];
 
 function Index() {
