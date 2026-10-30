@@ -27,7 +27,7 @@ function About() {
           <p>Trenérka hledání lanýžů.&nbsp;</p>
           <p>Petra s Hubert se věnují noseworku, hledání lanýžů a dalším psím sportům.&nbsp;<br />Klíčem úspěchu je trpělivost, systematický přístup a radost ze společné práce psa s člověkem.</p>
           <ul className="space-y-2 text-foreground">
-            <li>🐾 První závod v hledání lanýžů v ČR 2026</li>
+            <li>🐾 Pořádání prvního závodu v hledání lanýžů v ČR 2026</li>
             <li>🐾 Zkouška hledání bílých lanýžů v Bagno di Romagna</li>
             <li>🐾 Nejlepší pracovní pes 2025 - Hubert</li>
           </ul>
