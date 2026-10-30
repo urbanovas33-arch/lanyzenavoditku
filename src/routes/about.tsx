@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout, PageHeader } from "@/components/SiteLayout";
-import trainer from "@/assets/trainer.jpg";
+import about1 from "@/assets/about-1.jpeg.asset.json";
+import about2 from "@/assets/about-2.jpeg.asset.json";
+import about3 from "@/assets/about-3.jpeg.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -19,7 +21,13 @@ function About() {
     <SiteLayout>
       <PageHeader eyebrow="O NÁS" title="Petra Urbanová a Hubert" intro="Trenérka a lektorka lanýžových psů a její pes Karl HUBERT Lagott Angel Navajo" />
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 md:grid-cols-2">
-        <img src={trainer} alt="Sara with a golden retriever" loading="lazy" width={1008} height={1200} className="rounded-3xl shadow-soft" />
+        <div className="grid gap-4">
+          <img src={about1.url} alt="Petra with Hubert" loading="lazy" className="w-full rounded-3xl object-cover shadow-soft" />
+          <div className="grid grid-cols-2 gap-4">
+            <img src={about2.url} alt="Hubert — Nejlepší pracovní pes 2025" loading="lazy" className="w-full rounded-3xl object-cover shadow-soft" />
+            <img src={about3.url} alt="Petra a Hubert" loading="lazy" className="w-full rounded-3xl object-cover shadow-soft" />
+          </div>
+        </div>
         <div className="space-y-5 text-lg text-muted-foreground">
           <h2 className="text-3xl font-bold text-foreground">O nás</h2>
           <p>Trenérka hledání lanýžů.&nbsp;</p>
