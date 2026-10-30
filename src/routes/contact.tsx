@@ -18,7 +18,7 @@ const EMAIL = "petrau@volny.cz";
 const field = "w-full rounded-xl border border-input bg-card px-4 py-3 outline-none focus:ring-2 focus:ring-ring";
 
 function Contact() {
-  const [f, setF] = useState({ name: "", dog: "", training: "Puppy class", message: "" });
+  const [f, setF] = useState({ name: "", dog: "", training: "1 trénink", message: "" });
   const set = (k: keyof typeof f) => (e: { target: { value: string } }) => setF({ ...f, [k]: e.target.value });
 
   function submit(e: FormEvent) {
@@ -38,7 +38,7 @@ function Contact() {
             <input className={field} value={f.dog} onChange={set("dog")} /></label>
           <label className="block space-y-2"><span className="font-semibold">Trénink</span>
             <select className={field} value={f.training} onChange={set("training")}>
-              <option>Puppy class</option><option>Private lesson</option><option>Agility session</option><option>Not sure yet</option>
+              <option>1 trénink</option><option>Soukromá lekce</option><option>Pernamentka 10x</option><option>Nevím ještě</option>
             </select></label>
           <label className="block space-y-2"><span className="font-semibold">Zpráva</span>
             <textarea rows={5} className={field} value={f.message} onChange={set("message")} /></label>
