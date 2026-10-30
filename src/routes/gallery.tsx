@@ -5,6 +5,8 @@ import { SiteLayout, PageHeader } from "@/components/SiteLayout";
 import poster from "@/assets/gallery-poster.jpeg.asset.json";
 import hubertSuit from "@/assets/gallery-hubert-suit.jpeg.asset.json";
 import stand from "@/assets/gallery-stand.jpeg.asset.json";
+import clubItaliano from "@/assets/club-italiano-lagotto.jpeg.asset.json";
+import studDog from "@/assets/hubert-stud-dog.jpeg.asset.json";
 
 export const Route = createFileRoute("/gallery")({
   head: () => ({
@@ -22,6 +24,8 @@ const photos = [
   { src: poster.url, alt: "Plakát Sportovní hledání lanýžů s Hubertem" },
   { src: hubertSuit.url, alt: "Hubert v obleku s kloboukem a kávou" },
   { src: stand.url, alt: "Závody v lovu lanýžů 2026/25.10." },
+  { src: clubItaliano.url, alt: "Club Italiano Lagotto — Máte doma lanýžového specialistu?" },
+  { src: studDog.url, alt: "Hubert — Nejlepší pracovní pes 2025" },
 ];
 
 function Gallery() {
