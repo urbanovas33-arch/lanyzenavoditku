@@ -22,7 +22,7 @@ const EMAIL = "petrau@volny.cz";
 const field = "w-full rounded-xl border border-input bg-card px-4 py-3 outline-none focus:ring-2 focus:ring-ring";
 
 function Contact() {
-  const send = submitContact.useServerFn ? submitContact : submitContact;
+  const send = useServerFn(submitContact);
   const [f, setF] = useState({ name: "", dog: "", training: "1 trénink", message: "" });
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
