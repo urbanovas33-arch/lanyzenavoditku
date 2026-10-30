@@ -25,7 +25,7 @@ const photos = [
 function Gallery() {
   return (
     <SiteLayout>
-      <PageHeader eyebrow="GALERIE" title="\n" intro="Videa na instagramu @lagottohubert" />
+      <PageHeader eyebrow="GALERIE" title="Tréninky a akce 2026" intro="Videa na instagramu @lagottohubert" />
       <section className="mx-auto grid max-w-6xl gap-5 px-5 py-20 sm:grid-cols-2">
         {photos.map((p) => (
           <figure key={p.alt} className="overflow-hidden rounded-3xl shadow-soft">
