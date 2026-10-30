@@ -96,12 +96,12 @@ function Gallery() {
           </button>
           <figure className="flex max-h-full w-full max-w-7xl flex-col items-center" onClick={(e) => e.stopPropagation()}>
             <img
-              src={photos[active].src}
-              alt={photos[active].alt}
+              src={photos[active]!.src}
+              alt={photos[active]!.alt}
               className="max-h-[88vh] w-auto max-w-full rounded-2xl object-contain"
             />
             <figcaption className="mt-3 text-center text-sm text-white/80">
-              {photos[active].alt} · {active + 1} / {photos.length}
+              {photos[active]!.alt} · {active + 1} / {photos.length}
             </figcaption>
           </figure>
           <button
