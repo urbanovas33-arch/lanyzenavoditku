@@ -16,7 +16,7 @@ export const Route = createFileRoute("/services")({
 const services = [
   { name: "1 x trénink", price: "500 Kč", per: "", points: ["Malá skupina, do 4 pejsků", "Plošné hledání lanýžů & značení", "60 minut"] },
   { name: "Soukromá lekce", price: "700 Kč", per: "", points: ["Soukromý trénink", "Značení nálezu, hledání tréninkového lanýže, plošné čuchání", "45 minut"], featured: true },
-  { name: "Pernamentka 10x trénink", price: "4 500 Kč", per: "", points: ["Jumps, tunnels and weaving", "Builds confidence and focus", "45 minut/ 1 trénink"] },
+  { name: "Pernamentka 10x trénink", price: "4 500 Kč", per: "", points: ["10 x trénink, malá skupina", "Plošné hledání lanýžů a značení", "60 minut/ 1 trénink"] },
 ];
 
 function Services() {
