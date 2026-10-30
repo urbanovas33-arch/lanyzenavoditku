@@ -3,7 +3,6 @@ import { SiteLayout, PageHeader } from "@/components/SiteLayout";
 import poster from "@/assets/gallery-poster.jpeg.asset.json";
 import hubertSuit from "@/assets/gallery-hubert-suit.jpeg.asset.json";
 import stand from "@/assets/gallery-stand.jpeg.asset.json";
-import hero from "@/assets/hero.jpg";
 
 export const Route = createFileRoute("/gallery")({
   head: () => ({
@@ -21,7 +20,6 @@ const photos = [
   { src: poster.url, alt: "Plakát Sportovní hledání lanýžů s Hubertem" },
   { src: hubertSuit.url, alt: "Hubert v obleku s kloboukem a kávou" },
   { src: stand.url, alt: "Hubert u stánku Lagotto-lanýže" },
-  { src: hero, alt: "Lagotto Romagnolo hledá lanýže v lese" },
 ];
 
 function Gallery() {
