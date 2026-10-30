@@ -23,7 +23,7 @@ function About() {
         <div className="space-y-5 text-lg text-muted-foreground">
           <h2 className="text-3xl font-bold text-foreground">O nás</h2>
           <p>Trenérka hledání lanýžů.&nbsp;</p>
-          <p>Every dog is different, so every plan is too. Whether you have a wild puppy, a shy rescue or a dog who pulls on the leash, we'll work at your dog's pace.</p>
+          <p>Petra s Hubert se věnují noseworku, hledání lanýžů a dalším psím sportům.&nbsp;<br />Klíčem úspěchu je trpělivost, systematický přístup a radost ze společné práce psa s člověkem.</p>
           <ul className="space-y-2 text-foreground">
             <li>🐾 První závod v hledání lanýžů v ČR 2026</li>
             <li>🐾 Zkouška hledání bílých lanýžů v Bagno di Romagna</li>
