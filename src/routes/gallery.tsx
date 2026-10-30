@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout, PageHeader } from "@/components/SiteLayout";
+import poster from "@/assets/gallery-poster.jpeg.asset.json";
+import hubertSuit from "@/assets/gallery-hubert-suit.jpeg.asset.json";
+import stand from "@/assets/gallery-stand.jpeg.asset.json";
 import hero from "@/assets/hero.jpg";
-import puppy from "@/assets/puppy.jpg";
-import agility from "@/assets/agility.jpg";
-import trainer from "@/assets/trainer.jpg";
 
 export const Route = createFileRoute("/gallery")({
   head: () => ({
@@ -18,10 +18,10 @@ export const Route = createFileRoute("/gallery")({
 });
 
 const photos = [
-  { src: hero, alt: "Border collie in a meadow" },
-  { src: puppy, alt: "Puppy learning to sit" },
-  { src: agility, alt: "Dog jumping an agility hurdle" },
-  { src: trainer, alt: "Sara with a golden retriever" },
+  { src: poster.url, alt: "Plakát Sportovní hledání lanýžů s Hubertem" },
+  { src: hubertSuit.url, alt: "Hubert v obleku s kloboukem a kávou" },
+  { src: stand.url, alt: "Hubert u stánku Lagotto-lanýže" },
+  { src: hero, alt: "Lagotto Romagnolo hledá lanýže v lese" },
 ];
 
 function Gallery() {
