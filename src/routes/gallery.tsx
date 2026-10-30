@@ -21,7 +21,7 @@ export const Route = createFileRoute("/gallery")({
 const photos = [
   { src: poster.url, alt: "Plakát Sportovní hledání lanýžů s Hubertem" },
   { src: hubertSuit.url, alt: "Hubert v obleku s kloboukem a kávou" },
-  { src: stand.url, alt: "Hubert u stánku Lagotto-lanýže" },
+  { src: stand.url, alt: "Závody v lovu lanýžů 2026/25.10." },
 ];
 
 function Gallery() {
