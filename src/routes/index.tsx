@@ -3,6 +3,7 @@ import { SiteLayout, btn, btnOutline } from "@/components/SiteLayout";
 import hero from "@/assets/hero.jpg";
 import puppy from "@/assets/puppy-classes.jpeg.asset.json";
 import agility from "@/assets/agility.jpg";
+import truffleTraining from "@/assets/truffle-training.jpeg.asset.json";
 import trainer from "@/assets/trainer.jpg";
 
 export const Route = createFileRoute("/")({
@@ -19,7 +20,7 @@ export const Route = createFileRoute("/")({
 
 const cards = [
   { img: puppy.url, title: "Hubertův pohárek 2026", text: "Závody v lovu lanýžů 25.10.2026 v Táboře." },
-  { img: trainer, title: "Sportovní hledání lanýžů", text: "Čmuchání s Vaším Lagotto Romagnolo" },
+  { img: truffleTraining.url, title: "Sportovní hledání lanýžů", text: "Čmuchání s Vaším Lagotto Romagnolo" },
   { img: agility, title: "PERNAMENTKA", text: "Pernamentka na 10 tréninků" },
 ];
 
