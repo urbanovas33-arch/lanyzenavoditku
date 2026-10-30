@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout, PageHeader } from "@/components/SiteLayout";
 import about1 from "@/assets/about-1.jpeg.asset.json";
-import about2 from "@/assets/about-2.jpeg.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -22,9 +21,6 @@ function About() {
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 md:grid-cols-2">
         <div className="grid gap-4">
           <img src={about1.url} alt="Petra with Hubert" loading="lazy" className="w-full rounded-3xl object-cover shadow-soft" />
-          <div className="grid grid-cols-2 gap-4">
-            <img src={about2.url} alt="Hubert — Nejlepší pracovní pes 2025" loading="lazy" className="w-full rounded-3xl object-cover shadow-soft" />
-          </div>
         </div>
         <div className="space-y-5 text-lg text-muted-foreground">
           <h2 className="text-3xl font-bold text-foreground">O nás</h2>
