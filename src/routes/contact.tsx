@@ -32,7 +32,7 @@ function Contact() {
       <PageHeader eyebrow="KONTAKT" title="Napište nám" intro="Přihlášení se" />
       <section className="mx-auto max-w-2xl px-5 py-20">
         <form onSubmit={submit} className="space-y-5 rounded-3xl bg-card p-8 shadow-soft">
-          <label className="block space-y-2"><span className="font-semibold">Jméno</span>
+          <label className="block space-y-2"><span className="font-semibold">Jméno/Příjmení</span>
             <input required className={field} value={f.name} onChange={set("name")} /></label>
           <label className="block space-y-2"><span className="font-semibold">Jméno pejska</span>
             <input className={field} value={f.dog} onChange={set("dog")} /></label>
