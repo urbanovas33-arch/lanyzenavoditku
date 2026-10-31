@@ -5,10 +5,10 @@ import about1 from "@/assets/about-1.jpeg.asset.json";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About me — Happy Paws Training" },
-      { name: "description", content: "Meet the trainer behind Happy Paws and the gentle way I work with dogs." },
-      { property: "og:title", content: "About me — Happy Paws Training" },
-      { property: "og:description", content: "Meet the trainer behind Happy Paws and the gentle way I work with dogs." },
+      { title: "O nás — Lagotto Hubert" },
+      { name: "description", content: "Petra Urbanová a Hubert — trenérka a lektorka lanýžových psů." },
+      { property: "og:title", content: "O nás — Lagotto Hubert" },
+      { property: "og:description", content: "Petra Urbanová a Hubert — trenérka a lektorka lanýžových psů." },
     ],
   }),
   component: About,

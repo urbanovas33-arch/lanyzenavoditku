@@ -78,8 +78,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Happy Paws Training" },
-      { name: "description", content: "Kind, reward-based dog training." },
+      { title: "Lagotto Hubert — Sportovní hledání lanýžů" },
+      { name: "description", content: "Sportovní hledání lanýžů s Hubertem — tréninky pro vás a vašeho pejska." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },

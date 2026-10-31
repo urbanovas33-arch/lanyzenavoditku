@@ -9,10 +9,10 @@ import trainer from "@/assets/trainer.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Happy Paws Training — Kind dog training" },
-      { name: "description", content: "Friendly, reward-based dog training: puppy classes, obedience and agility." },
-      { property: "og:title", content: "Happy Paws Training" },
-      { property: "og:description", content: "Friendly, reward-based dog training: puppy classes, obedience and agility." },
+      { title: "Lagotto Hubert — Sportovní hledání lanýžů" },
+      { name: "description", content: "Sportovní hledání lanýžů s Hubertem — tréninky, závody a akce pro vás a vašeho pejska." },
+      { property: "og:title", content: "Lagotto Hubert — Sportovní hledání lanýžů" },
+      { property: "og:description", content: "Sportovní hledání lanýžů s Hubertem — tréninky, závody a akce pro vás a vašeho pejska." },
     ],
   }),
   component: Index,

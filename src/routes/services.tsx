@@ -4,9 +4,9 @@ import { SiteLayout, PageHeader, btn } from "@/components/SiteLayout";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Training & prices — Happy Paws Training" },
+      { title: "Ceník — Lagotto Hubert" },
       { name: "description", content: "Puppy classes, private obedience lessons and agility sessions with clear prices." },
-      { property: "og:title", content: "Training & prices — Happy Paws Training" },
+      { property: "og:title", content: "Ceník — Lagotto Hubert" },
       { property: "og:description", content: "Puppy classes, private obedience lessons and agility sessions with clear prices." },
     ],
   }),
