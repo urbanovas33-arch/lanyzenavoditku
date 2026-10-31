@@ -3,7 +3,7 @@ import { SiteLayout, btn, btnOutline } from "@/components/SiteLayout";
 import hero from "@/assets/hero.jpg";
 import puppy from "@/assets/puppy-classes.jpeg.asset.json";
 import agility from "@/assets/pernamentka.jpeg.asset.json";
-import truffleTraining from "@/assets/truffle-training.jpeg.asset.json";
+import truffleTraining from "@/assets/truffle-training-2.jpeg.asset.json";
 import trainer from "@/assets/trainer.jpg";
 
 export const Route = createFileRoute("/")({
