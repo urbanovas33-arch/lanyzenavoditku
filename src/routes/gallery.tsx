@@ -12,9 +12,9 @@ import podzim from "@/assets/podzimni-trenink-hubert.jpeg.asset.json";
 export const Route = createFileRoute("/gallery")({
   head: () => ({
     meta: [
-      { title: "Gallery — Happy Paws Training" },
+      { title: "Galerie — Lagotto Hubert" },
       { name: "description", content: "Photos of the happy dogs I've trained: puppies, family dogs and agility stars." },
-      { property: "og:title", content: "Gallery — Happy Paws Training" },
+      { property: "og:title", content: "Galerie — Lagotto Hubert" },
       { property: "og:description", content: "Photos of the happy dogs I've trained: puppies, family dogs and agility stars." },
     ],
   }),
