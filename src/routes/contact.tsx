@@ -23,7 +23,7 @@ const field = "w-full rounded-xl border border-input bg-card px-4 py-3 outline-n
 
 function Contact() {
   const send = useServerFn(submitContact);
-  const [f, setF] = useState({ name: "", dog: "", training: "1 trénink", message: "" });
+  const [f, setF] = useState({ name: "", dog: "", training: "1x trénink", message: "" });
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -47,7 +47,7 @@ function Contact() {
           <div className="rounded-3xl bg-card p-8 text-center shadow-soft">
             <h2 className="text-2xl font-bold text-primary">Děkujeme!</h2>
             <p className="mt-3 text-muted-foreground">Vaše přihláška byla odeslána. Ozveme se vám co nejdříve.</p>
-            <button type="button" onClick={() => { setF({ name: "", dog: "", training: "1 trénink", message: "" }); setSent(false); }} className={`${btn} mt-6`}>
+            <button type="button" onClick={() => { setF({ name: "", dog: "", training: "1x trénink", message: "" }); setSent(false); }} className={`${btn} mt-6`}>
               Poslat další
             </button>
           </div>
@@ -59,7 +59,7 @@ function Contact() {
               <input className={field} value={f.dog} onChange={set("dog")} /></label>
             <label className="block space-y-2"><span className="font-semibold">Trénink</span>
               <select className={field} value={f.training} onChange={set("training")}>
-                <option>1 trénink</option><option>Soukromá lekce</option><option>Pernamentka 10x</option><option>Nevím ještě</option>
+                <option>1x trénink</option><option>Soukromá lekce</option><option>Pernamentka 10x</option><option>Majela 1ks</option><option>Nevím ještě</option>
               </select></label>
             <label className="block space-y-2"><span className="font-semibold">Zpráva</span>
               <textarea rows={5} className={field} value={f.message} onChange={set("message")} /></label>
