@@ -59,7 +59,7 @@ function Contact() {
               <input className={field} value={f.dog} onChange={set("dog")} /></label>
             <label className="block space-y-2"><span className="font-semibold">Trénink</span>
               <select className={field} value={f.training} onChange={set("training")}>
-                <option>1 trénink</option><option>Soukromá lekce</option><option>Pernamentka 10x</option><option>Nevím ještě</option>
+                <option>1x trénink</option><option>Soukromá lekce</option><option>Pernamentka 10x</option><option>Majela 1ks</option><option>Nevím ještě</option>
               </select></label>
             <label className="block space-y-2"><span className="font-semibold">Zpráva</span>
               <textarea rows={5} className={field} value={f.message} onChange={set("message")} /></label>
