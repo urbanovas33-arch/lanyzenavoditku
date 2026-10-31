@@ -62,9 +62,9 @@ function Index() {
 
       <section className="bg-sage/30">
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-5 px-5 py-16 text-center">
-          <h2 className="text-3xl font-bold">Ready to start training?</h2>
-          <p className="max-w-lg text-muted-foreground">Tell me about your dog and we'll find the right plan together.</p>
-          <Link to="/contact" className={btn}>Get in touch</Link>
+          <h2 className="text-3xl font-bold">Chcete začít a nevíte jak?</h2>
+          <p className="max-w-lg text-muted-foreground">Napište mi o Vašem pejskovi a co s ním chcete dosáhnout.</p>
+          <Link to="/contact" className={btn}>Napsat</Link>
         </div>
       </section>
     </SiteLayout>
