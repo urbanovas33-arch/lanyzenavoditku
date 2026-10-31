@@ -23,7 +23,7 @@ const field = "w-full rounded-xl border border-input bg-card px-4 py-3 outline-n
 
 function Contact() {
   const send = useServerFn(submitContact);
-  const [f, setF] = useState({ name: "", dog: "", training: "1 trénink", message: "" });
+  const [f, setF] = useState({ name: "", dog: "", training: "1x trénink", message: "" });
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -47,7 +47,7 @@ function Contact() {
           <div className="rounded-3xl bg-card p-8 text-center shadow-soft">
             <h2 className="text-2xl font-bold text-primary">Děkujeme!</h2>
             <p className="mt-3 text-muted-foreground">Vaše přihláška byla odeslána. Ozveme se vám co nejdříve.</p>
-            <button type="button" onClick={() => { setF({ name: "", dog: "", training: "1 trénink", message: "" }); setSent(false); }} className={`${btn} mt-6`}>
+            <button type="button" onClick={() => { setF({ name: "", dog: "", training: "1x trénink", message: "" }); setSent(false); }} className={`${btn} mt-6`}>
               Poslat další
             </button>
           </div>
