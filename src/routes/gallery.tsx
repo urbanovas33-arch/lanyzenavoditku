@@ -7,6 +7,7 @@ import hubertSuit from "@/assets/gallery-hubert-suit.jpeg.asset.json";
 import stand from "@/assets/gallery-stand.jpeg.asset.json";
 import clubItaliano from "@/assets/club-italiano-lagotto.jpeg.asset.json";
 import studDog from "@/assets/hubert-stud-dog.jpeg.asset.json";
+import podzim from "@/assets/podzimni-trenink-hubert.jpeg.asset.json";
 
 export const Route = createFileRoute("/gallery")({
   head: () => ({
@@ -26,6 +27,7 @@ const photos = [
   { src: stand.url, alt: "Závody v lovu lanýžů 2026/25.10." },
   { src: clubItaliano.url, alt: "Club Italiano Lagotto — Máte doma lanýžového specialistu? 2025" },
   { src: studDog.url, alt: "Hubert — Nejlepší pracovní pes 2025" },
+  { src: podzim.url, alt: "Podzimní trénink s Hubertem" },
 ];
 
 function Gallery() {
