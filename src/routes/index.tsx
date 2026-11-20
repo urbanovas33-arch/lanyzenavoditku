@@ -38,8 +38,8 @@ function Index() {
             SPORTOVNÍ HLEDÁNÍ LANÝŽŮ
           </h1>
           <p className="mt-5 max-w-md text-lg text-primary-foreground/90">
-            Představujeme v České republice zcela novou kynologickou disciplínu, ve které nejde jen o výkon jednotlivce, ale o dokonalou souhru týmu - člověka a jeho psa.{"\u00a0\n"}
-            Bud´te u zrodu nové disciplíny v republice a psát historii tohoto sportu u nás.{"\u00a0\n"}
+            Představujeme v České republice zcela novou kynologickou disciplínu, ve které nejde jen o výkon jednotlivce, ale o dokonalou souhru týmu - člověka a jeho psa.{"\u00a0\u00a0\n"}
+            Bud´te u zrodu nové disciplíny v republice a psát historii tohoto sportu u nás.{"\u00a0\u00a0\n"}
             Dva parťáci, jeden tým - od prvních tréninků až na mistrovskou úroveň
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
