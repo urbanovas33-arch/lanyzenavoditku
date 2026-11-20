@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout, btn, btnOutline } from "@/components/SiteLayout";
-import hero from "@/assets/hero.jpg";
+import heroAsset from "@/assets/hubert-hero.jpg.asset.json";
+const hero = heroAsset.url;
 import puppy from "@/assets/puppy-classes.jpeg.asset.json";
 import agility from "@/assets/pernamentka.jpeg.asset.json";
 import truffleTraining from "@/assets/truffle-training-2.jpeg.asset.json";
@@ -28,7 +29,7 @@ function Index() {
   return (
     <SiteLayout>
       <section className="relative overflow-hidden">
-        <img src={hero} alt="Border collie looking up at its trainer" width={1600} height={1008} className="absolute inset-0 h-full w-full object-cover" />
+        <img src={hero} alt="Lagotto Romagnolo Hubert" width={1600} height={1008} className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-6xl px-5 py-28 md:py-40">
           <p className="font-semibold uppercase tracking-widest text-accent">VÍTEJTE!</p>
