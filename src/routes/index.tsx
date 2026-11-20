@@ -5,6 +5,7 @@ const hero = heroAsset.url;
 import puppy from "@/assets/puppy-classes.jpeg.asset.json";
 import agility from "@/assets/pernamentka.jpeg.asset.json";
 import truffleTraining from "@/assets/truffle-training-2.jpeg.asset.json";
+import vanocni from "@/assets/vanocni-akce.jpeg.asset.json";
 import trainer from "@/assets/trainer.jpg";
 
 export const Route = createFileRoute("/")({
@@ -20,6 +21,7 @@ export const Route = createFileRoute("/")({
 });
 
 const cards = [
+  { img: vanocni.url, title: "Vánoční akce", text: "Permanentka na 10 tréninků za 5 000,-" },
   { img: puppy.url, title: "Hubertův pohárek 2026", text: "Závody v lovu lanýžů 25.10.2026 v Táboře." },
   { img: truffleTraining.url, title: "Sportovní hledání lanýžů", text: "Čmuchání s Vaším Lagotto Romagnolo" },
   { img: agility.url, title: "PERNAMENTKA", text: "Pernamentka na 10 tréninků" },
@@ -48,7 +50,7 @@ function Index() {
 
       <section className="mx-auto max-w-6xl px-5 py-20">
         <h2 className="text-3xl font-bold md:text-4xl">AKTUALITY</h2>
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
+        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {cards.map((c) => (
             <Link to="/services" key={c.title} className="group overflow-hidden rounded-2xl bg-card shadow-soft transition-transform hover:-translate-y-1">
               <img src={c.img} alt={c.title} loading="lazy" width={1024} height={1024} className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-105" />
