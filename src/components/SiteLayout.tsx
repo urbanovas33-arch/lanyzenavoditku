@@ -36,7 +36,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <footer className="bg-secondary text-secondary-foreground">
         <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-4 px-5 py-8 text-sm">
           <p className="font-display text-lg">🐾 SPORTOVNÍ HLEDÁNÍ LANÝŽŮ S HUBERTEM</p>
-          <p className="opacity-80">@lagottohubert</p>
+          <p className="opacity-80">INSTAGRAM   @lanyzenavoditku</p>
         </div>
       </footer>
     </div>
