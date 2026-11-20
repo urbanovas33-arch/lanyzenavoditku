@@ -24,7 +24,7 @@ const cards = [
   { img: vanocni.url, title: "Vánoční akce", text: "Permanentka na 10 tréninků za 5 000,-" },
   { img: puppy.url, title: "Hubertův pohárek 2026", text: "Závody v lovu lanýžů 25.10.2026 v Táboře." },
   { img: truffleTraining.url, title: "Sportovní hledání lanýžů", text: "Čmuchání s Vaším Lagotto Romagnolo" },
-  { img: agility.url, title: "PERNAMENTKA", text: "Pernamentka na 10 tréninků" },
+  { img: agility.url, title: "PERMANENTKA", text: "Permanentka na 10 tréninků" },
 ];
 
 function Index() {
