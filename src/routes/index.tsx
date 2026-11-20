@@ -33,9 +33,8 @@ function Index() {
       <section className="relative overflow-hidden">
         <img src={hero} alt="Lagotto Romagnolo Hubert" width={1600} height={1008} className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
-        <div className="relative mx-auto max-w-6xl px-5 py-28 md:py-40">
-          <p className="font-semibold uppercase tracking-widest text-accent">{"\n"}</p>
-          <h1 className="mt-3 max-w-xl text-5xl font-bold leading-tight text-primary-foreground md:text-6xl">
+        <div className="relative mx-auto max-w-6xl px-5 pt-10 pb-28 md:pt-14 md:pb-40">
+          <h1 className="max-w-xl text-5xl font-bold leading-tight text-primary-foreground md:text-6xl">
             SPORTOVNÍ HLEDÁNÍ LANÝŽŮ
           </h1>
           <p className="mt-5 max-w-md text-lg text-primary-foreground/90">
