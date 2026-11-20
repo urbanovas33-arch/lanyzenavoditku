@@ -23,13 +23,13 @@ export const Route = createFileRoute("/gallery")({
 });
 
 const photos: { src: string; alt: string; video?: boolean }[] = [
+  { src: hubertVideo.url, alt: "Video s Hubertem", video: true },
   { src: poster.url, alt: "Plakát Sportovní hledání lanýžů s Hubertem" },
   { src: hubertSuit.url, alt: "Hubert v obleku s kloboukem a kávou (AI)" },
   { src: stand.url, alt: "Závody v lovu lanýžů 2026/25.10." },
   { src: clubItaliano.url, alt: "Club Italiano Lagotto — Máte doma lanýžového specialistu? 2025" },
   { src: studDog.url, alt: "Hubert — Nejlepší pracovní pes 2025" },
   { src: podzim.url, alt: "Podzimní trénink s Hubertem" },
-  { src: hubertVideo.url, alt: "Video s Hubertem", video: true },
 ];
 
 function Gallery() {
