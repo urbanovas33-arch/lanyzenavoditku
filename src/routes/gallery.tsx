@@ -7,6 +7,7 @@ import hubertSuit from "@/assets/gallery-hubert-suit.jpeg.asset.json";
 import stand from "@/assets/gallery-stand.jpeg.asset.json";
 import clubItaliano from "@/assets/club-italiano-lagotto.jpeg.asset.json";
 import studDog from "@/assets/hubert-stud-dog.jpeg.asset.json";
+import hubertVideo from "@/assets/hubert-video.mp4.asset.json";
 import podzim from "@/assets/podzimni-trenink-hubert.jpeg.asset.json";
 
 export const Route = createFileRoute("/gallery")({
@@ -21,13 +22,14 @@ export const Route = createFileRoute("/gallery")({
   component: Gallery,
 });
 
-const photos = [
+const photos: { src: string; alt: string; video?: boolean }[] = [
   { src: poster.url, alt: "Plakát Sportovní hledání lanýžů s Hubertem" },
   { src: hubertSuit.url, alt: "Hubert v obleku s kloboukem a kávou (AI)" },
   { src: stand.url, alt: "Závody v lovu lanýžů 2026/25.10." },
   { src: clubItaliano.url, alt: "Club Italiano Lagotto — Máte doma lanýžového specialistu? 2025" },
   { src: studDog.url, alt: "Hubert — Nejlepší pracovní pes 2025" },
   { src: podzim.url, alt: "Podzimní trénink s Hubertem" },
+  { src: hubertVideo.url, alt: "Video s Hubertem", video: true },
 ];
 
 function Gallery() {
@@ -70,7 +72,11 @@ function Gallery() {
               className="block w-full cursor-zoom-in"
               aria-label={`Zvětšit fotku: ${p.alt}`}
             >
+              {p.video ? (
+                <video src={p.src} muted playsInline autoPlay loop preload="metadata" className="aspect-[4/3] w-full object-cover" />
+              ) : (
               <img src={p.src} alt={p.alt} loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-105" />
+              )}
             </button>
           </figure>
         ))}
@@ -101,11 +107,15 @@ function Gallery() {
             <ChevronLeft className="h-7 w-7" />
           </button>
           <figure className="flex max-h-full w-full max-w-7xl flex-col items-center" onClick={(e) => e.stopPropagation()}>
+            {photos[active]!.video ? (
+              <video src={photos[active]!.src} controls autoPlay playsInline className="max-h-[88vh] w-auto max-w-full rounded-2xl" />
+            ) : (
             <img
               src={photos[active]!.src}
               alt={photos[active]!.alt}
               className="max-h-[88vh] w-auto max-w-full rounded-2xl object-contain"
             />
+            )}
             <figcaption className="mt-3 text-center text-sm text-white/80">
               {photos[active]!.alt} · {active + 1} / {photos.length}
             </figcaption>
