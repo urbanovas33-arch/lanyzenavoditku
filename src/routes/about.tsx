@@ -18,8 +18,8 @@ function About() {
   return (
     <SiteLayout>
       <PageHeader eyebrow="O NÁS" title="Petra Urbanová a Hubert" intro="Trenérka a lektorka lanýžových psů a její pes Karl HUBERT Lagott Angel Navajo" />
-      <section className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 md:grid-cols-2">
-        <div className="grid gap-4">
+      <section className="mx-auto flow-root max-w-6xl px-5 py-20">
+        <div className="mb-8 w-full md:float-left md:mb-6 md:mr-8 md:w-1/2">
           <img src={about1.url} alt="Petra with Hubert" loading="lazy" className="w-full rounded-3xl object-cover shadow-soft" />
         </div>
         <div className="space-y-5 text-lg text-muted-foreground">
