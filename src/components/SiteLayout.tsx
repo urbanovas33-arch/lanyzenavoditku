@@ -15,7 +15,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <header className="sticky top-0 z-20 border-b border-border bg-background/90 backdrop-blur">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-4">
           <Link to="/" className="font-display text-xl font-bold text-secondary">
-            🐾 LANÝŽE NA VODÍTKU
+            LANÝŽE NA VODÍTKU
           </Link>
           <nav className="flex flex-wrap gap-1 text-sm">
             {nav.map((n) => (
@@ -35,7 +35,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <main className="flex-1">{children}</main>
       <footer className="bg-secondary text-secondary-foreground">
         <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-4 px-5 py-8 text-sm">
-          <p className="font-display text-lg">🐾 SPORTOVNÍ HLEDÁNÍ LANÝŽŮ S HUBERTEM</p>
+          <p className="font-display text-lg">SPORTOVNÍ HLEDÁNÍ LANÝŽŮ S HUBERTEM</p>
           <p className="opacity-80">INSTAGRAM   @lanyzenavoditku</p>
         </div>
       </footer>
