@@ -60,6 +60,8 @@ function Contact() {
             <label className="block space-y-2"><span className="font-semibold">Vyberte</span>
               <select className={field} value={f.training} onChange={set("training")}>
                 <option>1x trénink</option>
+                <option>Vánoční permanentka - akce</option>
+                <option>Permanentka 10x trénink</option>
               </select></label>
             <label className="block space-y-2"><span className="font-semibold">Zpráva</span>
               <textarea rows={5} className={field} value={f.message} onChange={set("message")} /></label>
