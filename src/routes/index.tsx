@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout, btn, btnOutline } from "@/components/SiteLayout";
-import heroAsset from "@/assets/hubert-hero.jpg.asset.json";
+import heroAsset from "@/assets/petra-hubert-forest.jpg.asset.json";
 const hero = heroAsset.url;
 import puppy from "@/assets/puppy-classes.jpeg.asset.json";
 import agility from "@/assets/pernamentka.jpeg.asset.json";
