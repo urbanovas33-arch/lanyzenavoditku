@@ -24,8 +24,8 @@ function About() {
         </div>
         <div className="space-y-5 text-lg text-muted-foreground">
           <h2 className="text-3xl font-bold text-foreground">O nás</h2>
-          <p>Trenérka hledání lanýžů.&nbsp;</p>
-          <p>Petra s Hubert se věnují noseworku, hledání lanýžů a dalším psím sportům.&nbsp;<br />Klíčem úspěchu je trpělivost, systematický přístup a radost ze společné práce psa s člověkem.</p>
+          <p>{"\n"}</p>
+          <p>Petra s Hubert - tým s nosem na lanýže<br /><br /><br />Jsme dvojice, kterou spojuje radost ze společné práce a psích sportů. S Hubertem, psem plemene Lagotto Romagnolo, se věnujeme především noseworku a hlednání lanýžů, ale baví nás i další kynologické discpilíny.<br /><br /><br />Naše společná cesta a poctivý trénink přinesly i krásné úspěchy. V říjmu 2025 jsme v italském Bagno di Romagna úspěšně složili zkoušku v hledání vzácných bílých lanýžů a Hubert byl za své výkony vyhlášen Nejlepším pracovním psem LGR roku 2025.&nbsp;<br /><br /><br />Nadšení pro tuto jedinečnou disciplínu rádi předáváme dál. V říjnu 2026 jsme v táborském lesparku Pintovka uspořádali historicky první závody v hledání lanýžů v Čechách - Hubertův pohárek.&nbsp;</p>
           <ul className="space-y-2 text-foreground">
             <li>🐾 Pořádání prvního závodu v hledání lanýžů v ČR 2026<br />- Hubertův pohárek</li>
             <li>🐾 Zkouška hledání bílých lanýžů v Bagno di Romagna</li>
