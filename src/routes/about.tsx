@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout, PageHeader } from "@/components/SiteLayout";
 import about1 from "@/assets/petra-hubert-club-italiano.jpeg.asset.json";
+import forestTraining from "@/assets/petra-hubert-forest-training.jpg.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -26,6 +27,9 @@ function About() {
           <h2 className="text-3xl font-bold text-foreground">O nás</h2>
           <p>{"\n"}</p>
           <p>Petra s Hubert - tým s nosem na lanýže<br /><br /><br />Jsme dvojice, kterou spojuje radost ze společné práce a psích sportů. S Hubertem, psem plemene Lagotto Romagnolo, se věnujeme především noseworku a hlednání lanýžů, ale baví nás i další kynologické discpilíny.<br /><br /><br />Naše společná cesta a poctivý trénink přinesly i krásné úspěchy. V říjmu 2025 jsme v italském Bagno di Romagna úspěšně složili zkoušku v hledání vzácných bílých lanýžů a Hubert byl za své výkony vyhlášen Nejlepším pracovním psem LGR roku 2025.&nbsp;<br /><br /><br />Nadšení pro tuto jedinečnou disciplínu rádi předáváme dál. V říjnu 2026 jsme v táborském lesparku Pintovka uspořádali historicky první závody v hledání lanýžů v Čechách - Hubertův pohárek.&nbsp;</p>
+        </div>
+        <div className="clear-both pt-10">
+          <img src={forestTraining.url} alt="Petra a Hubert při společném tréninku v lese" loading="lazy" className="h-auto w-full rounded-3xl shadow-soft" />
         </div>
       </section>
     </SiteLayout>
