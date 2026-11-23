@@ -56,7 +56,7 @@ function Contact() {
           <form onSubmit={submit} className="space-y-5 rounded-3xl bg-card p-8 shadow-soft">
             <label className="block space-y-2"><span className="font-semibold">Jméno/Příjmení</span>
               <input required className={field} value={f.name} onChange={set("name")} /></label>
-            <label className="block space-y-2"><span className="font-semibold">Jméno pejska</span>
+            <label className="block space-y-2"><span className="font-semibold">Kontakt/email/telefon</span>
               <input className={field} value={f.dog} onChange={set("dog")} /></label>
             <label className="block space-y-2"><span className="font-semibold">Vyberte</span>
               <select className={field} value={f.training} onChange={set("training")}>
