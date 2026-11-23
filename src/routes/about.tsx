@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout, PageHeader } from "@/components/SiteLayout";
 import about1 from "@/assets/petra-hubert-club-italiano.jpeg.asset.json";
 import forestTraining from "@/assets/petra-hubert-forest-training.jpg.asset.json";
+import trophy from "@/assets/nejlepsi-pracovni-pes-lgr-2025.jpeg.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -25,6 +26,9 @@ function About() {
       <section className="mx-auto flow-root max-w-6xl px-5 py-20">
         <div className="mb-8 w-full md:float-left md:mb-6 md:mr-8 md:w-1/2">
           <img src={about1.url} alt="Petra with Hubert" loading="lazy" className="w-full rounded-3xl object-cover shadow-soft" />
+        </div>
+        <div className="mb-8 w-full md:float-right md:mb-6 md:ml-8 md:w-1/3">
+          <img src={trophy.url} alt="Pohár Nejlepší pracovní pes LGR 2025" loading="lazy" className="w-full rounded-3xl object-cover shadow-soft" />
         </div>
         <div className="space-y-5 text-lg text-muted-foreground">
           <h2 className="text-3xl font-bold text-foreground">O nás</h2>
