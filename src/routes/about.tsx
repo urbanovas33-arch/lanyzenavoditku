@@ -6,10 +6,13 @@ import forestTraining from "@/assets/petra-hubert-forest-training.jpg.asset.json
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "O nás — Lagotto Hubert" },
-      { name: "description", content: "Petra Urbanová a Hubert — trenérka a lektorka lanýžových psů." },
-      { property: "og:title", content: "O nás — Lagotto Hubert" },
-      { property: "og:description", content: "Petra Urbanová a Hubert — trenérka a lektorka lanýžových psů." },
+      { title: "O nás — LANÝŽE NA VODÍTKU" },
+      { name: "description", content: "Petra Urbanová a Hubert — jak se z lagotta stane lanýžový specialista." },
+      { property: "og:site_name", content: "LANÝŽE NA VODÍTKU" },
+      { property: "og:type", content: "website" },
+      { property: "og:title", content: "O nás — LANÝŽE NA VODÍTKU" },
+      { property: "og:description", content: "Petra Urbanová a Hubert — jak se z lagotta stane lanýžový specialista." },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: About,

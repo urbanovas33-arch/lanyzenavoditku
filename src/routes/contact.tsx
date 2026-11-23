@@ -7,11 +7,12 @@ import { submitContact } from "@/lib/contact.functions";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Kontakt — Sportovní hledání lanýžů s Hubertem" },
-      { name: "description", content: "Přihlášení se na trénink hledání lanýžů." },
-      { property: "og:title", content: "Kontakt — Sportovní hledání lanýžů s Hubertem" },
-      { property: "og:description", content: "Přihlášení se na trénink hledání lanýžů." },
+      { title: "Kontakt — LANÝŽE NA VODÍTKU" },
+      { name: "description", content: "Přihlaste se na trénink hledání lanýžů nebo se na cokoliv zeptejte." },
+      { property: "og:site_name", content: "LANÝŽE NA VODÍTKU" },
       { property: "og:type", content: "website" },
+      { property: "og:title", content: "Kontakt — LANÝŽE NA VODÍTKU" },
+      { property: "og:description", content: "Přihlaste se na trénink hledání lanýžů nebo se na cokoliv zeptejte." },
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),

@@ -12,10 +12,13 @@ import trainer from "@/assets/trainer.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Lagotto Hubert — Sportovní hledání lanýžů" },
+      { title: "LANÝŽE NA VODÍTKU — Sportovní hledání lanýžů" },
       { name: "description", content: "Sportovní hledání lanýžů s Hubertem — tréninky, závody a akce pro vás a vašeho pejska." },
-      { property: "og:title", content: "Lagotto Hubert — Sportovní hledání lanýžů" },
+      { property: "og:site_name", content: "LANÝŽE NA VODÍTKU" },
+      { property: "og:type", content: "website" },
+      { property: "og:title", content: "LANÝŽE NA VODÍTKU — Sportovní hledání lanýžů" },
       { property: "og:description", content: "Sportovní hledání lanýžů s Hubertem — tréninky, závody a akce pro vás a vašeho pejska." },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Index,

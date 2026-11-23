@@ -4,10 +4,13 @@ import { SiteLayout, PageHeader, btn } from "@/components/SiteLayout";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Ceník — Lagotto Hubert" },
-      { name: "description", content: "Puppy classes, private obedience lessons and agility sessions with clear prices." },
-      { property: "og:title", content: "Ceník — Lagotto Hubert" },
-      { property: "og:description", content: "Puppy classes, private obedience lessons and agility sessions with clear prices." },
+      { title: "Ceník — LANÝŽE NA VODÍTKU" },
+      { name: "description", content: "Ceník tréninků sportovního hledání lanýžů — jednotlivá lekce i permanentka na 10 tréninků." },
+      { property: "og:site_name", content: "LANÝŽE NA VODÍTKU" },
+      { property: "og:type", content: "website" },
+      { property: "og:title", content: "Ceník — LANÝŽE NA VODÍTKU" },
+      { property: "og:description", content: "Ceník tréninků sportovního hledání lanýžů — jednotlivá lekce i permanentka na 10 tréninků." },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Services,

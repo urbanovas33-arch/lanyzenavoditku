@@ -13,10 +13,13 @@ import podzim from "@/assets/podzimni-trenink-hubert.jpeg.asset.json";
 export const Route = createFileRoute("/gallery")({
   head: () => ({
     meta: [
-      { title: "Galerie — Lagotto Hubert" },
-      { name: "description", content: "Photos of the happy dogs I've trained: puppies, family dogs and agility stars." },
-      { property: "og:title", content: "Galerie — Lagotto Hubert" },
-      { property: "og:description", content: "Photos of the happy dogs I've trained: puppies, family dogs and agility stars." },
+      { title: "Galerie — LANÝŽE NA VODÍTKU" },
+      { name: "description", content: "Fotky a videa z tréninků a akcí 2026 — Instagram @lanyzenavoditku." },
+      { property: "og:site_name", content: "LANÝŽE NA VODÍTKU" },
+      { property: "og:type", content: "website" },
+      { property: "og:title", content: "Galerie — LANÝŽE NA VODÍTKU" },
+      { property: "og:description", content: "Fotky a videa z tréninků a akcí 2026 — Instagram @lanyzenavoditku." },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Gallery,
