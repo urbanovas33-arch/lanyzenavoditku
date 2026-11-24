@@ -35,13 +35,13 @@ function Index() {
   return (
     <SiteLayout>
       <section className="relative overflow-hidden">
-        <img src={hero} alt="Lagotto Romagnolo Hubert" width={1600} height={1008} className="absolute inset-0 h-full w-full object-cover" />
+        <img src={hero} alt="Lagotto Romagnolo Hubert" width={1600} height={1008} className="absolute inset-0 h-full w-full object-cover object-right" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-6xl px-5 pt-10 pb-28 md:pt-14 md:pb-40">
           <h1 className="max-w-xl text-5xl font-bold leading-tight text-primary-foreground md:text-6xl">
             SPORTOVNÍ HLEDÁNÍ LANÝŽŮ
           </h1>
-          <p className="mt-5 max-w-md text-lg text-primary-foreground/90">
+          <p className="mt-5 max-w-sm text-lg text-primary-foreground/90">
             Představujeme v České republice zcela novou kynologickou disciplínu, ve které nejde jen o výkon jednotlivce, ale o dokonalou souhru týmu - člověka a jeho psa.{"\u00a0\u00a0\n"}
             Bud´te u zrodu nové disciplíny v republice a psát historii tohoto sportu u nás.{"\u00a0\u00a0\n"}
             Dva parťáci, jeden tým - od prvních tréninků až na mistrovskou úroveň
