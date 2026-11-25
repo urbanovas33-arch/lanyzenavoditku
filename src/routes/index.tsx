@@ -35,7 +35,7 @@ function Index() {
   return (
     <SiteLayout>
       <section className="relative overflow-hidden">
-        <img src={hero} alt="Lagotto Romagnolo Hubert" width={1600} height={1008} className="absolute inset-0 h-full w-full object-cover object-right" />
+        <img src={hero} alt="Lagotto Romagnolo Hubert" width={1600} height={1008} className="absolute inset-0 h-full w-full object-cover object-center md:object-right" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-6xl px-5 pt-10 pb-28 md:pt-14 md:pb-40">
           <h1 className="max-w-xl text-5xl font-bold leading-tight text-primary-foreground md:text-6xl">
