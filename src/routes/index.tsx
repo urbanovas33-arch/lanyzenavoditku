@@ -25,10 +25,10 @@ export const Route = createFileRoute("/")({
 });
 
 const cards = [
-  { img: vanocni.url, title: "Vánoční akce", text: "Permanentka na 10 tréninků za 5 000,-" },
-  { img: puppy.url, title: "Hubertův pohárek 2026", text: "Závody v lovu lanýžů 25.10.2026 v Táboře." },
-  { img: truffleTraining.url, title: "Sportovní hledání lanýžů", text: "Čmuchání s Vaším Lagotto Romagnolo" },
-  { img: agility.url, title: "PERMANENTKA", text: "Permanentka na 10 tréninků" },
+  { img: vanocni.url, title: "Vánoční akce", text: "Permanentka na 10 tréninků za 5 000,-", to: "/services" },
+  { img: puppy.url, title: "Hubertův pohárek 2026", text: "Závody v lovu lanýžů 25.10.2026 v Táboře.", to: "/gallery" },
+  { img: truffleTraining.url, title: "Sportovní hledání lanýžů", text: "Čmuchání s Vaším Lagotto Romagnolo", to: "/services" },
+  { img: agility.url, title: "PERMANENTKA", text: "Permanentka na 10 tréninků", to: "/services" },
 ];
 
 function Index() {
@@ -57,7 +57,7 @@ function Index() {
         <h2 className="text-3xl font-bold md:text-4xl">AKTUALITY</h2>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {cards.map((c) => (
-            <Link to="/services" key={c.title} className="group overflow-hidden rounded-2xl bg-card shadow-soft transition-transform hover:-translate-y-1">
+            <Link to={c.to} key={c.title} className="group overflow-hidden rounded-2xl bg-card shadow-soft transition-transform hover:-translate-y-1">
               <img src={c.img} alt={c.title} loading="lazy" width={1024} height={1024} className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-105" />
               <div className="p-6">
                 <h3 className="text-xl font-semibold">{c.title}</h3>
