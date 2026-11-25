@@ -9,6 +9,16 @@ import clubItaliano from "@/assets/club-italiano-lagotto.jpeg.asset.json";
 import studDog from "@/assets/hubert-stud-dog.jpeg.asset.json";
 import hubertVideo from "@/assets/hubert-video.mp4.asset.json";
 import podzim from "@/assets/podzimni-trenink-hubert.jpeg.asset.json";
+import poharekVideo from "@/assets/poharek-video.asset.json";
+import poharekPodium from "@/assets/poharek-podium.asset.json";
+import poharekVitezove from "@/assets/poharek-vitezove.asset.json";
+import poharekVyhlaseni from "@/assets/poharek-vyhlaseni.asset.json";
+import poharekDiplom from "@/assets/poharek-diplom.asset.json";
+import poharekOceni from "@/assets/poharek-oceni.asset.json";
+import poharekSkupina from "@/assets/poharek-skupina.asset.json";
+import poharekTasky from "@/assets/poharek-tasky.asset.json";
+import poharekLes1 from "@/assets/poharek-les-1.asset.json";
+import poharekLes2 from "@/assets/poharek-les-2.asset.json";
 
 export const Route = createFileRoute("/gallery")({
   head: () => ({
@@ -25,26 +35,63 @@ export const Route = createFileRoute("/gallery")({
   component: Gallery,
 });
 
-const photos: { src: string; alt: string; video?: boolean }[] = [
-  { src: hubertVideo.url, alt: "Video s Hubertem", video: true },
-  { src: poster.url, alt: "Plakát Sportovní hledání lanýžů s Hubertem" },
-  { src: hubertSuit.url, alt: "Hubert v obleku s kloboukem a kávou (AI)" },
-  { src: stand.url, alt: "Závody v lovu lanýžů 2026/25.10." },
-  { src: clubItaliano.url, alt: "Club Italiano Lagotto — Máte doma lanýžového specialistu? 2025" },
-  { src: studDog.url, alt: "Hubert — Nejlepší pracovní pes 2025" },
-  { src: podzim.url, alt: "Podzimní trénink s Hubertem" },
+type Item = { src: string; alt: string; video?: boolean };
+type Album = { name: string; intro: string; items: Item[] };
+
+const albums: Album[] = [
+  {
+    name: "Hubertův pohárek",
+    intro: "Závody v lovu lanýžů — 25. 10. 2026",
+    items: [
+      { src: poharekVideo.url, alt: "Video z Hubertova pohárku", video: true },
+      { src: poharekPodium.url, alt: "Vyhlášení vítězů u stupňů 1, 2, 3" },
+      { src: poharekVitezove.url, alt: "Stupně vítězů: 1. Dante, 2. Yamie, 3. Bea" },
+      { src: poharekVyhlaseni.url, alt: "Vyhlášení vítězů s diplomem" },
+      { src: poharekDiplom.url, alt: "Předávání diplomů" },
+      { src: poharekOceni.url, alt: "Předání ocenění" },
+      { src: poharekSkupina.url, alt: "Účastníci závodu s pejsky" },
+      { src: poharekTasky.url, alt: "Tašky Hubertův pohárek 2026" },
+      { src: poharekLes1.url, alt: "Hledání v podzimním lese" },
+      { src: poharekLes2.url, alt: "Tým v terénu" },
+      { src: stand.url, alt: "Závody v lovu lanýžů 2026/25.10." },
+    ],
+  },
+  {
+    name: "Tréninky a akce",
+    intro: "Fotky a videa z tréninků a akcí",
+    items: [
+      { src: hubertVideo.url, alt: "Video s Hubertem", video: true },
+      { src: poster.url, alt: "Plakát Sportovní hledání lanýžů s Hubertem" },
+      { src: hubertSuit.url, alt: "Hubert v obleku s kloboukem a kávou (AI)" },
+      { src: clubItaliano.url, alt: "Club Italiano Lagotto — Máte doma lanýžového specialistu? 2025" },
+      { src: studDog.url, alt: "Hubert — Nejlepší pracovní pes 2025" },
+      { src: podzim.url, alt: "Podzimní trénink s Hubertem" },
+    ],
+  },
 ];
 
+type Active = { album: number; index: number };
+
 function Gallery() {
-  const [active, setActive] = useState<number | null>(null);
+  const [active, setActive] = useState<Active | null>(null);
 
   const close = useCallback(() => setActive(null), []);
   const prev = useCallback(
-    () => setActive((i) => (i === null ? i : (i - 1 + photos.length) % photos.length)),
+    () =>
+      setActive((a) => {
+        if (a === null) return a;
+        const len = albums[a.album]!.items.length;
+        return { album: a.album, index: (a.index - 1 + len) % len };
+      }),
     [],
   );
   const next = useCallback(
-    () => setActive((i) => (i === null ? i : (i + 1) % photos.length)),
+    () =>
+      setActive((a) => {
+        if (a === null) return a;
+        const len = albums[a.album]!.items.length;
+        return { album: a.album, index: (a.index + 1) % len };
+      }),
     [],
   );
 
@@ -63,29 +110,38 @@ function Gallery() {
     };
   }, [active, close, prev, next]);
 
+  const current = active === null ? null : albums[active.album]!.items[active.index]!;
+
   return (
     <SiteLayout>
       <PageHeader eyebrow="GALERIE" title="Tréninky a akce 2026" intro="Fotky a videa na INSTAGRAMU @lanyzenavoditku" />
-      <section className="mx-auto grid max-w-6xl gap-5 px-5 py-20 sm:grid-cols-2">
-        {photos.map((p, i) => (
-          <figure key={p.alt} className="overflow-hidden rounded-3xl shadow-soft">
-            <button
-              type="button"
-              onClick={() => setActive(i)}
-              className="block w-full cursor-zoom-in"
-              aria-label={`Zvětšit fotku: ${p.alt}`}
-            >
-              {p.video ? (
-                <video src={p.src} muted playsInline autoPlay loop preload="metadata" className="aspect-[4/3] w-full object-cover" />
-              ) : (
-              <img src={p.src} alt={p.alt} loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-105" />
-              )}
-            </button>
-          </figure>
-        ))}
-      </section>
 
-      {active !== null && (
+      {albums.map((album, ai) => (
+        <section key={album.name} className="mx-auto max-w-6xl px-5 py-14">
+          <h2 className="text-3xl font-bold md:text-4xl">{album.name}</h2>
+          <p className="mt-2 text-muted-foreground">{album.intro}</p>
+          <div className="mt-8 columns-2 gap-5 md:columns-3">
+            {album.items.map((p, i) => (
+              <figure key={p.alt} className="mb-5 break-inside-avoid overflow-hidden rounded-3xl shadow-soft">
+                <button
+                  type="button"
+                  onClick={() => setActive({ album: ai, index: i })}
+                  className="block w-full cursor-zoom-in"
+                  aria-label={`Zvětšit fotku: ${p.alt}`}
+                >
+                  {p.video ? (
+                    <video src={p.src} muted playsInline autoPlay loop preload="metadata" className="max-h-[460px] w-full object-cover" />
+                  ) : (
+                    <img src={p.src} alt={p.alt} loading="lazy" className="w-full transition-transform duration-500 hover:scale-105" />
+                  )}
+                </button>
+              </figure>
+            ))}
+          </div>
+        </section>
+      ))}
+
+      {current && active && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/90 p-4"
           role="dialog"
@@ -110,17 +166,13 @@ function Gallery() {
             <ChevronLeft className="h-7 w-7" />
           </button>
           <figure className="flex max-h-full w-full max-w-7xl flex-col items-center" onClick={(e) => e.stopPropagation()}>
-            {photos[active]!.video ? (
-              <video src={photos[active]!.src} controls autoPlay playsInline className="max-h-[88vh] w-auto max-w-full rounded-2xl" />
+            {current.video ? (
+              <video src={current.src} controls autoPlay playsInline className="max-h-[88vh] w-auto max-w-full rounded-2xl" />
             ) : (
-            <img
-              src={photos[active]!.src}
-              alt={photos[active]!.alt}
-              className="max-h-[88vh] w-auto max-w-full rounded-2xl object-contain"
-            />
+              <img src={current.src} alt={current.alt} className="max-h-[88vh] w-auto max-w-full rounded-2xl object-contain" />
             )}
             <figcaption className="mt-3 text-center text-sm text-white/80">
-              {photos[active]!.alt} · {active + 1} / {photos.length}
+              {albums[active.album]!.name} · {current.alt} · {active.index + 1} / {albums[active.album]!.items.length}
             </figcaption>
           </figure>
           <button
