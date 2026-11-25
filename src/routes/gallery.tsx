@@ -5,10 +5,8 @@ import { SiteLayout, PageHeader } from "@/components/SiteLayout";
 import poster from "@/assets/gallery-poster.jpeg.asset.json";
 import hubertSuit from "@/assets/gallery-hubert-suit.jpeg.asset.json";
 import stand from "@/assets/gallery-stand.jpeg.asset.json";
-import clubItaliano from "@/assets/club-italiano-lagotto.jpeg.asset.json";
 import studDog from "@/assets/hubert-stud-dog.jpeg.asset.json";
 import hubertVideo from "@/assets/hubert-video.mp4.asset.json";
-import podzim from "@/assets/podzimni-trenink-hubert.jpeg.asset.json";
 import poharekVideo from "@/assets/poharek-video.asset.json";
 import poharekPodium from "@/assets/poharek-podium.asset.json";
 import poharekVitezove from "@/assets/poharek-vitezove.asset.json";
@@ -63,9 +61,7 @@ const albums: Album[] = [
       { src: hubertVideo.url, alt: "Video s Hubertem", video: true },
       { src: poster.url, alt: "Plakát Sportovní hledání lanýžů s Hubertem" },
       { src: hubertSuit.url, alt: "Hubert v obleku s kloboukem a kávou (AI)" },
-      { src: clubItaliano.url, alt: "Club Italiano Lagotto — Máte doma lanýžového specialistu? 2025" },
       { src: studDog.url, alt: "Hubert — Nejlepší pracovní pes 2025" },
-      { src: podzim.url, alt: "Podzimní trénink s Hubertem" },
     ],
   },
 ];
