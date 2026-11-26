@@ -42,7 +42,7 @@ function Contact() {
 
   return (
     <SiteLayout>
-      <PageHeader eyebrow="KONTAKT" title="Napište nám" intro="Přihlášení se" />
+      <PageHeader eyebrow="KONTAKT" title="Napište nám" intro="ZAVOLEJTE / WHATSAPP 731 44 62 32" />
       <section className="mx-auto max-w-2xl px-5 py-20">
         {sent ? (
           <div className="rounded-3xl bg-card p-8 text-center shadow-soft">
