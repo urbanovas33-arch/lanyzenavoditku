@@ -10,5 +10,6 @@
 <!-- LOVABLE:END -->
 
 - Explicitly prerender every public content route with automatic discovery disabled; the public output must run without a server on root-directory FTP hosting.
+- Preserve trailing slashes in the shared router so directory-index prerender requests render without redirects; hosted prerendering does not follow redirects.
 - Run the static export after Vite completes and copy the finalized client output to `.output/public`, verifying all HTML pages first; Nitro may copy assets before TanStack finishes prerendering.
 - Submit contact requests through the browser's generated Cloud client, with shared input validation and no server-function dependency; static hosting cannot execute application server functions.
