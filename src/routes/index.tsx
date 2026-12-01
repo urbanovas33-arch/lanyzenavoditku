@@ -19,6 +19,8 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "LANÝŽE NA VODÍTKU — Sportovní hledání lanýžů" },
       { property: "og:description", content: "Sportovní hledání lanýžů s Hubertem — tréninky, závody a akce pro vás a vašeho pejska." },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:image", content: hero },
+      { name: "twitter:image", content: hero },
     ],
   }),
   component: Index,

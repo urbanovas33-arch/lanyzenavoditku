@@ -1,8 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
-import { useServerFn } from "@tanstack/react-start";
 import { SiteLayout, PageHeader, btn } from "@/components/SiteLayout";
-import { submitContact } from "@/lib/contact.functions";
+import { submitContact } from "@/lib/contact";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -23,7 +22,6 @@ const EMAIL = "petrau@volny.cz";
 const field = "w-full rounded-xl border border-input bg-card px-4 py-3 outline-none focus:ring-2 focus:ring-ring";
 
 function Contact() {
-  const send = useServerFn(submitContact);
   const [f, setF] = useState({ name: "", dog: "", training: "1x trénink", message: "" });
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
@@ -34,10 +32,14 @@ function Contact() {
     e.preventDefault();
     setSending(true);
     setFailed(false);
-    const result = await send({ data: f });
-    setSending(false);
-    if (result.ok) setSent(true);
-    else setFailed(true);
+    try {
+      await submitContact(f);
+      setSent(true);
+    } catch {
+      setFailed(true);
+    } finally {
+      setSending(false);
+    }
   }
 
   return (
