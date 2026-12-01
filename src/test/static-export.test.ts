@@ -11,7 +11,7 @@ describe("FTP static export", () => {
   it("copies all five rendered pages and assets into .output/public", () => {
     const root = mkdtempSync(join(tmpdir(), "static-export-"));
     try {
-      for (const page of [...pages, "assets/app.js"]) {
+      for (const page of [...pages, "assets/app.js", "images/photo1.jpg"]) {
         const file = join(root, "dist/client", page);
         mkdirSync(dirname(file), { recursive: true });
         writeFileSync(file, page.endsWith(".html") ? "<html><body><h1>Page</h1></body></html>" : "export {};" );
@@ -19,6 +19,7 @@ describe("FTP static export", () => {
       execFileSync(process.execPath, [script], { cwd: root });
       for (const page of pages) expect(readFileSync(join(root, ".output/public", page), "utf8")).toContain("<h1>");
       expect(readFileSync(join(root, ".output/public/assets/app.js"), "utf8")).toBe("export {};");
+      expect(readFileSync(join(root, ".output/public/images/photo1.jpg"), "utf8")).toBe("export {};");
     } finally {
       rmSync(root, { recursive: true, force: true });
     }

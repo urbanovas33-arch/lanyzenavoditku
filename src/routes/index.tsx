@@ -1,13 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout, btn, btnOutline } from "@/components/SiteLayout";
-import heroAsset from "@/assets/petra-hubert-forest.jpg.asset.json";
-const hero = heroAsset.url;
-import puppy from "@/assets/puppy-classes.jpeg.asset.json";
-import agility from "@/assets/pernamentka.jpeg.asset.json";
-import truffleTraining from "@/assets/truffle-training-2.jpeg.asset.json";
-import vanocni from "@/assets/vanocni-akce.jpeg.asset.json";
-import hubertHledani from "@/assets/hubert-hledani.jpeg.asset.json";
-import trainer from "@/assets/trainer.jpg";
+const heroAsset = "/images/photo1.jpg";
+const hero = heroAsset;
+const puppy = "/images/photo2.jpg";
+const agility = "/images/photo3.jpg";
+const truffleTraining = "/images/photo4.jpg";
+const vanocni = "/images/photo5.jpg";
+const hubertHledani = "/images/photo6.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -19,18 +18,16 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "LANÝŽE NA VODÍTKU — Sportovní hledání lanýžů" },
       { property: "og:description", content: "Sportovní hledání lanýžů s Hubertem — tréninky, závody a akce pro vás a vašeho pejska." },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:image", content: hero },
-      { name: "twitter:image", content: hero },
     ],
   }),
   component: Index,
 });
 
 const cards = [
-  { img: vanocni.url, title: "Vánoční akce", text: "Permanentka na 10 tréninků za 5 000,-", to: "/services" },
-  { img: puppy.url, title: "Hubertův pohárek 2026", text: "Závody v lovu lanýžů 25.10.2026 v Táboře.", to: "/gallery" },
-  { img: truffleTraining.url, title: "Sportovní hledání lanýžů", text: "Čmuchání s Vaším Lagotto Romagnolo", to: "/services" },
-  { img: agility.url, title: "PERMANENTKA", text: "Permanentka na 10 tréninků", to: "/services" },
+  { img: vanocni, title: "Vánoční akce", text: "Permanentka na 10 tréninků za 5 000,-", to: "/services" },
+  { img: puppy, title: "Hubertův pohárek 2026", text: "Závody v lovu lanýžů 25.10.2026 v Táboře.", to: "/gallery" },
+  { img: truffleTraining, title: "Sportovní hledání lanýžů", text: "Čmuchání s Vaším Lagotto Romagnolo", to: "/services" },
+  { img: agility, title: "PERMANENTKA", text: "Permanentka na 10 tréninků", to: "/services" },
 ];
 
 function Index() {
@@ -74,7 +71,7 @@ function Index() {
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-5 px-5 py-16 text-center">
           <h2 className="text-3xl font-bold">Chcete začít a nevíte jak?</h2>
           <p className="max-w-lg whitespace-pre-line text-muted-foreground">{"Čich psa , intuice člověka a dokonalá souhra obou.\u00a0 Pes přináší svůj geniální čich, vy mu dáváte podporu a dokážete číst jeho řeč těla.\u00a0\nBez vzájemného napojení a týmové práce se neobejdete - úspěch je vždy dílem obou.\u00a0 Pes dokáže pod povrchem vycítit i tu nejjemnější stopu vzácné vůně, ale bez vedení, čtení jemných signálů a správného načasování ze strany psovoda by byl úkol poloviční.\u00a0 Člověk a pes tu tvoří jeden sehraný organismus.\u00a0 Každý nález je společným vítězstvím , které prohlubuje vzájemnou důvěru a porozumění.\u00a0"}</p>
-          <img src={hubertHledani.url} alt="Hubert při hledání lanýžů" className="w-full max-w-lg rounded-2xl shadow-soft" loading="lazy" />
+          <img src={hubertHledani} alt="Hubert při hledání lanýžů" className="w-full max-w-lg rounded-2xl shadow-soft" loading="lazy" />
           <p className="max-w-lg whitespace-pre-line text-muted-foreground">{"Hledání lanýžů s Hubertem nabízí unikátní spojení přírody a zábavy pro každého psího nadšence.\u00a0 Naše tréninky jsou pečlivě přizpůsobené jak úplným začátečníkům, tak pokročilým týmům, kteří chtějí svoje dovednosti v terénu posunout na mistrovskou úroveň.\u00a0 \u00a0Začátečníci procházejí postupným výcvikem od základního seznámení s pachem lanýže ( imprinting ) až po nácvik spolehlivého markeru, tedy přesného označení místa nálezu.\u00a0 Při tréninku pracujeme s majelou, výcvikovou pomůckou ve tvaru malého míčku. Jakmile pes pach bezpečně rozpozná, učí se ho jasně a klidně lokalizovat bez poškození vzácné houby.\u00a0 Pokročilé týmy se zaměřují na reálnou praxi a náročnější výzvy. Jejich úkolem je v různě složitých přírodních terénech vyhledat\na vyznačit minimálně tři skryté vzorky, což prověří vytrvalost, soustředění i přesnost psa v proměnlivých podmínkách.\u00a0 \u00a0Systematické tréninky vás krok za krokem připraví na oficiální závody až po mistrovskou úroveň.\u00a0 Práce nosem je pro Lagotto Romagnolo tou nejpřirozenější a nejvíce naplňující aktivitou. Přijďte si vyzkoušet, jaké to je, když se naplno spolehnete jeden na druhého.\u00a0"}</p>
           <Link to="/contact" className={btn}>Napsat</Link>
         </div>

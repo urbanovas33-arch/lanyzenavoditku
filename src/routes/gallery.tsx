@@ -2,21 +2,21 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useCallback, useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { SiteLayout, PageHeader } from "@/components/SiteLayout";
-import poster from "@/assets/gallery-poster.jpeg.asset.json";
-import hubertSuit from "@/assets/gallery-hubert-suit.jpeg.asset.json";
-import stand from "@/assets/gallery-stand.jpeg.asset.json";
-import studDog from "@/assets/hubert-stud-dog.jpeg.asset.json";
+const poster = "/images/photo10.jpg";
+const hubertSuit = "/images/photo11.jpg";
+const stand = "/images/photo12.jpg";
+const studDog = "/images/photo13.jpg";
 import hubertVideo from "@/assets/hubert-video.mp4.asset.json";
 import poharekVideo from "@/assets/poharek-video.asset.json";
-import poharekPodium from "@/assets/poharek-podium.asset.json";
-import poharekVitezove from "@/assets/poharek-vitezove.asset.json";
-import poharekVyhlaseni from "@/assets/poharek-vyhlaseni.asset.json";
-import poharekDiplom from "@/assets/poharek-diplom.asset.json";
-import poharekOceni from "@/assets/poharek-oceni.asset.json";
-import poharekSkupina from "@/assets/poharek-skupina.asset.json";
-import poharekTasky from "@/assets/poharek-tasky.asset.json";
-import poharekLes1 from "@/assets/poharek-les-1.asset.json";
-import poharekLes2 from "@/assets/poharek-les-2.asset.json";
+const poharekPodium = "/images/photo14.jpg";
+const poharekVitezove = "/images/photo15.jpg";
+const poharekVyhlaseni = "/images/photo16.jpg";
+const poharekDiplom = "/images/photo17.jpg";
+const poharekOceni = "/images/photo18.jpg";
+const poharekSkupina = "/images/photo19.jpg";
+const poharekTasky = "/images/photo20.jpg";
+const poharekLes1 = "/images/photo21.jpg";
+const poharekLes2 = "/images/photo22.jpg";
 
 export const Route = createFileRoute("/gallery")({
   head: () => ({
@@ -42,16 +42,16 @@ const albums: Album[] = [
     intro: "Závody v lovu lanýžů — 25. 10. 2026",
     items: [
       { src: poharekVideo.url, alt: "Video z Hubertova pohárku", video: true },
-      { src: poharekPodium.url, alt: "Vyhlášení vítězů u stupňů 1, 2, 3" },
-      { src: poharekVitezove.url, alt: "Stupně vítězů: 1. Dante, 2. Yamie, 3. Bea" },
-      { src: poharekVyhlaseni.url, alt: "Vyhlášení vítězů s diplomem" },
-      { src: poharekDiplom.url, alt: "Předávání diplomů" },
-      { src: poharekOceni.url, alt: "Předání ocenění" },
-      { src: poharekSkupina.url, alt: "Účastníci závodu s pejsky" },
-      { src: poharekTasky.url, alt: "Tašky Hubertův pohárek 2026" },
-      { src: poharekLes1.url, alt: "Hledání v podzimním lese" },
-      { src: poharekLes2.url, alt: "Tým v terénu" },
-      { src: stand.url, alt: "Závody v lovu lanýžů 2026/25.10." },
+      { src: poharekPodium, alt: "Vyhlášení vítězů u stupňů 1, 2, 3" },
+      { src: poharekVitezove, alt: "Stupně vítězů: 1. Dante, 2. Yamie, 3. Bea" },
+      { src: poharekVyhlaseni, alt: "Vyhlášení vítězů s diplomem" },
+      { src: poharekDiplom, alt: "Předávání diplomů" },
+      { src: poharekOceni, alt: "Předání ocenění" },
+      { src: poharekSkupina, alt: "Účastníci závodu s pejsky" },
+      { src: poharekTasky, alt: "Tašky Hubertův pohárek 2026" },
+      { src: poharekLes1, alt: "Hledání v podzimním lese" },
+      { src: poharekLes2, alt: "Tým v terénu" },
+      { src: stand, alt: "Závody v lovu lanýžů 2026/25.10." },
     ],
   },
   {
@@ -59,9 +59,9 @@ const albums: Album[] = [
     intro: "Fotky a videa z tréninků a akcí",
     items: [
       { src: hubertVideo.url, alt: "Video s Hubertem", video: true },
-      { src: poster.url, alt: "Plakát Sportovní hledání lanýžů s Hubertem" },
-      { src: hubertSuit.url, alt: "Hubert v obleku s kloboukem a kávou (AI)" },
-      { src: studDog.url, alt: "Hubert — Nejlepší pracovní pes 2025" },
+      { src: poster, alt: "Plakát Sportovní hledání lanýžů s Hubertem" },
+      { src: hubertSuit, alt: "Hubert v obleku s kloboukem a kávou (AI)" },
+      { src: studDog, alt: "Hubert — Nejlepší pracovní pes 2025" },
     ],
   },
 ];
